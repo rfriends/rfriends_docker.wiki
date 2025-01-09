@@ -12,6 +12,7 @@
 　Dockerイメージの作成から実行まで。  
   
 １）Dockerfile  
+  
 Dockerfileをダウンロードする。これはubuntu 22.04にrfriends3をインストールして実行するDockerfileです。Dockerfileと同じ場所にstart.shを置いてください。  
    
 ```
@@ -19,8 +20,9 @@ Dockerfileをダウンロードする。これはubuntu 22.04にrfriends3をイ�
 # apt -y install git  
 # git clone https://github.com/rfriends/rfriends_docker.git  
 # cd rfriends_docker  
-``
+```
 ２）Dockerイメージの作成  
+
 　実行には時間がかかります。  
   
 ```
