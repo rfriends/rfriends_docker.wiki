@@ -1,0 +1,78 @@
+## dockerで「rfriendsでラジオ録音」rfriends3 版   
+  
+　本来、rfriendsはdocker向きではありません。当然ですが、終了すると設定や録音データはすべて消えます。docker環境がある人でrfriendsがどんなものか試してみるにはいいかも。おまけで、ホスト共有を使ってデータが消えないようにする設定も記述する予定です。  
+  
+　dockerに関しては初心者ですので、突っ込みどころ満載だと思います。  
+  
+## １．docker環境  
+  
+　docker環境に関しては構築済みを前提に話を進めます。 以下はrootで行って下さい。  
+  
+## ２．実行  
+　Dockerイメージの作成から実行まで。  
+  
+１）Dockerfile  
+Dockerfileをダウンロードする。これはubuntu 22.04にrfriends3をインストールして実行するDockerfileです。Dockerfileと同じ場所にstart.shを置いてください。  
+   
+```
+# cd ~/  
+# apt -y install git  
+# git clone https://github.com/rfriends/rfriends_docker.git  
+# cd rfriends_docker  
+``
+２）Dockerイメージの作成  
+　実行には時間がかかります。  
+  
+```
+$ sudo docker build -t rfriends3:latest Dockerfile  
+Successfully built xxxxxxxxxxxx   
+Successfully tagged rfriends3:latest  
+```
+
+と表示されたら成功です。  
+  
+３）Dockerイメージ一覧を確認  
+```
+$ docker images  
+REPOSITORY TAG IMAGE ID CREATED SIZE   
+rfriends3  
+```
+４）Dockerコンテナの起動  
+  
+ホスト側で  
+  
+```
+$ sudo docker run --rm -it rfriends3:latest  
+```
+５）rfriendsの実行  
+  
+ホスト側のブラウザで、172.17.0.2:8000と入力するとrfriends3が表示されます。  
+  
+まずは、ヘルプ->システム更新でrfriends3を最新にしてください。  
+  
+172.17.0.2はコンテナのIP アドレスです。  
+  
+６）終了  
+```
+$ exit  
+```
+設定したデータや録音データはすべて消えます。  
+  
+   
+  
+## ３．データ保存  
+
+　共有フォルダを設定することによりこの制限はなくなります。  
+  
+後日、その方法について記述します。  
+  
+## ４．その他  
+  
+　Dockerは同一環境の再現という意味ではとても有用だと感じました。そういう用途のものなので当然ですが。  
+  
+   
+  
+以上  
+  
+  
+  
