@@ -19,13 +19,13 @@ Dockerfileをダウンロードする。これはubuntu 22.04にrfriends3をイ�
 # cd ~/  
 # apt -y install git  
 # git clone https://github.com/rfriends/rfriends_docker.git  
-# cd rfriends_docker  
 ```
 ２）Dockerイメージの作成  
 
 　実行には時間がかかります。  
   
 ```
+# cd rfriends_docker  
 $ sudo docker build -t rfriends3:latest Dockerfile  
 Successfully built xxxxxxxxxxxx   
 Successfully tagged rfriends3:latest  
