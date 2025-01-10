@@ -1,6 +1,7 @@
 ## dockerで「rfriendsでラジオ録音」rfriends3 版   
   
-　本来、rfriendsはdocker向きではありません。当然ですが、終了すると設定や録音データはすべて消えます。docker環境がある人でrfriendsがどんなものか試してみるにはいいかもしれません。  
+　本来、rfriendsはdocker向きではありません。当然ですが、終了すると設定や録音データはすべて消えます。  
+docker環境がある人でrfriendsがどんなものか試してみるにはいいかもしれません。  
   
 　dockerに関しては初心者ですので、突っ込みどころ満載だと思います。  
   
@@ -19,7 +20,8 @@
   
 １）Dockerfile  
   
-Dockerfileをダウンロードする。これはubuntu 22.04にrfriends3をインストールして実行するDockerfileです。Dockerfileと同じ場所にstart.shを置いてください。  
+Dockerfileをダウンロードする。これはubuntu 24.04にrfriends3をインストールして実行するDockerfileです。  
+Dockerfileと同じ場所にstart.shを置いてください。  
    
 ```
 $ cd ~/  
