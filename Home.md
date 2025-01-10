@@ -10,7 +10,7 @@
 　以下のサイトが大変参考になります。  
 
 > [!TIP]
-> Ubuntu で Docker のインストール 
+> Ubuntu で Docker のインストール  
 > https://qiita.com/tf63/items/c21549ba44224722f301    
    
 ## ２．実行  
