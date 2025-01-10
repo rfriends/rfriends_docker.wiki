@@ -6,9 +6,16 @@
   
 ## １．docker環境  
   
-　docker環境に関しては構築済みを前提に話を進めます。 以下はrootで行って下さい。  
+　docker環境に関しては構築済みを前提に話を進めます。  
   
+  dockerグループを作成し，ユーザを所属させてください。  
+```
+$ sudo groupadd docker
+$ sudo usermod -aG docker <ユーザ名>  
+```
+   
 ## ２．実行  
+  
 　Dockerイメージの作成から実行まで。  
   
 １）Dockerfile  
@@ -16,10 +23,11 @@
 Dockerfileをダウンロードする。これはubuntu 22.04にrfriends3をインストールして実行するDockerfileです。Dockerfileと同じ場所にstart.shを置いてください。  
    
 ```
-# cd ~/  
-# apt -y install git  
-# git clone https://github.com/rfriends/rfriends_docker.git  
-```
+$ cd ~/  
+$ sudo apt-get -y install git  
+$ git clone https://github.com/rfriends/rfriends_docker.git  
+```  
+
 ２）Dockerイメージの作成  
 
 　実行には時間がかかります。  
@@ -33,6 +41,11 @@ Successfully tagged rfriends3:latest
 
 と表示されたら成功です。  
   
+アクセスエラーが出るときは以下を行って、再度実行してください。
+```
+$ sudo chmod 666 /var/run/docker.sock
+```
+  
 ３）Dockerイメージ一覧を確認  
 ```
 $ docker images  
@@ -41,11 +54,12 @@ rfriends3
 ```
 ４）Dockerコンテナの起動  
   
-ホスト側で  
+ホスト側で以下を実行してください。  
   
 ```
 $ sudo docker run --rm -it rfriends3:latest  
 ```
+
 ５）rfriendsの実行  
   
 ホスト側のブラウザで、
@@ -55,15 +69,15 @@ http://172.17.0.2:8000
 と入力するとrfriends3が表示されます。  
   
 まずは、ヘルプ->システム更新でrfriends3を最新にしてください。  
-172.17.0.2はコンテナのIP アドレスです。  
+172.17.0.2はコンテナのIPアドレスです。  
   
 ６）終了  
 ```
+ctl-cでビルトインサーバを終了させた後
 $ exit  
 ```
 設定したデータや録音データはすべて消えます。  
   
-   
   
 ## ３．データ保存  
 
