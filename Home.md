@@ -26,7 +26,7 @@ Dockerfileをダウンロードする。これはubuntu 22.04にrfriends3をイ�
   
 ```
 # cd rfriends_docker  
-$ sudo docker build -t rfriends3:latest Dockerfile  
+# docker build -t rfriends3:latest Dockerfile  
 Successfully built xxxxxxxxxxxx   
 Successfully tagged rfriends3:latest  
 ```
