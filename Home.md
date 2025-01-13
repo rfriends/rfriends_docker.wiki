@@ -7,6 +7,7 @@
 ## １．docker環境  
   
 　docker環境に関しては構築済みを前提に話を進めます。  
+sudoなしで実行できるよう設定してください。  
 　以下のサイトが大変参考になります。私はパターン1を実行しました。  
 
 > [!TIP]
@@ -19,9 +20,9 @@
   
 １）Dockerfile  
   
-Dockerfileをダウンロードする。これはubuntu 24.04にrfriends3をインストールして実行するDockerfileです。  
-Dockerfileと同じ場所にstart.shを置いてください。  
-   
+rfriends_docker.gitをクローンする。これはubuntu 24.04にrfriends3をインストールして実行します。  
+rfriends_docker.git内にDockerfile他必要なファイルがそろっています。  
+
 ```
 $ cd ~/  
 $ sudo apt-get -y install git  
@@ -30,12 +31,20 @@ $ git clone https://github.com/rfriends/rfriends_docker.git
 ```  
 
 ２）Dockerイメージの作成  
-
-　実行には時間がかかります。  
+  
+ホストで
+$ id
+uid=1000(user) gid=1000(user)
+を実行し
+Dockerfileのuid,gidを設定してください
+ENV uid=1000
+ENV gid=1000
+　
+実行には時間がかかります。  
   
 ```
 # cd rfriends_docker  
-# docker build -t rfriends3:latest Dockerfile  
+# docker build -t rfriends3  
 Successfully built xxxxxxxxxxxx   
 Successfully tagged rfriends3:latest  
 ```
@@ -58,7 +67,7 @@ rfriends3
 ホスト側で以下を実行してください。  
   
 ```
-$ sudo docker run --rm -it rfriends3:latest  
+$ sh ex_rfriends.sh
 ```
 
 ５）rfriendsの実行  
@@ -67,27 +76,23 @@ $ sudo docker run --rm -it rfriends3:latest
 ```
 http://172.17.0.2:8000
 ```
-と入力するとrfriends3が表示されます。  
+と入力するとrfriends3が表示されます。
+172.17.0.2はコンテナのIPアドレスです。     
   
 まずは、ヘルプ->システム更新でrfriends3を最新にしてください。  
-172.17.0.2はコンテナのIPアドレスです。  
+使用法については、チュートリアルを参考にしてください。  
+[チュートリアル](https://github.com/rfriends/rfriends3/wiki/%EF%BC%90%EF%BC%90%EF%BC%8E%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB) 
   
 ６）終了  
 ```
-ctl-cでビルトインサーバを終了させた後
-$ exit  
+ctl-cでコンテナを終了させてください。
 ```
-設定したデータや録音データはすべて消えます。  
-  
   
 ## ３．データ保存  
 
-　共有フォルダを設定することによりデータが消えるという制限はなくなります。  
+　$HOME/share/usr2 以下に録音データが保存されており、このデータはコンテナが終了しても残っています。  
+ただし、それ以外の予約、録音途中のデータは消えます。  
    
-  
-## ４．その他  
-  
-　Dockerは同一環境の再現という意味ではとても有用だと感じました。そういう用途のものなので当然ですが。  
   
    
   
