@@ -1,7 +1,6 @@
 ## dockerで「rfriendsでラジオ録音」rfriends3 版   
-  
-　本来、rfriendsはdocker向きではありません。当然ですが、終了すると設定や録音データはすべて消えます。  
-docker環境がある人でrfriendsがどんなものか試してみるにはいいかもしれません。  
+   
+　rfriendsがどんなものか試してみたい方のためにdocker環境用に作成しました。 
   
 　dockerに関しては初心者ですので、突っ込みどころ満載だと思います。  
   
