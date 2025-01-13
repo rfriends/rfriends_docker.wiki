@@ -41,7 +41,7 @@ uid=1000(user) gid=1000(user)
 Dockerfileのuid,gidを設定してください。  
 ENV uid=1000  
 ENV gid=1000  
-　
+  
 実行には時間がかかります。  
   
 ```
