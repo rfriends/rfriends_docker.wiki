@@ -32,13 +32,15 @@ $ git clone https://github.com/rfriends/rfriends_docker.git
 
 ２）Dockerイメージの作成  
   
-ホストで
-$ id
+ホストで  
+```
+$ id  
 uid=1000(user) gid=1000(user)
-を実行し
-Dockerfileのuid,gidを設定してください
-ENV uid=1000
-ENV gid=1000
+```
+を実行し  
+Dockerfileのuid,gidを設定してください。  
+ENV uid=1000  
+ENV gid=1000  
 　
 実行には時間がかかります。  
   
