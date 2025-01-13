@@ -43,8 +43,8 @@ ENV gid=1000
 実行には時間がかかります。  
   
 ```
-# cd rfriends_docker  
-# docker build -t rfriends3  
+$ cd rfriends_docker  
+$ docker build -t rfriends3  
 Successfully built xxxxxxxxxxxx   
 Successfully tagged rfriends3:latest  
 ```
