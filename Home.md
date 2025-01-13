@@ -1,4 +1,4 @@
-## dockerで「rfriendsでラジオ録音」rfriends3 版   
+## dockerで「rfriendsでラジオ録音」   
    
 　rfriendsがどんなものか試してみたい方のためにdocker環境用に作成しました。 
   
