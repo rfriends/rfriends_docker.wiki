@@ -13,6 +13,8 @@ sudoなしで実行できるよう設定してください。
 > [!TIP]
 > Ubuntu で Docker のインストール  
 > https://qiita.com/tf63/items/c21549ba44224722f301    
+>
+> ubuntu 22.04ではうまくいきますが、24.04では失敗します。
    
 ## ２．実行  
   
