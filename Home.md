@@ -11,9 +11,9 @@ sudoなしで実行できるよう設定してください。
 
 > [!TIP]
 > Ubuntu で Docker のインストール  
-> sudo apt install curl git -y
-> curl https://get.docker.com | sudo sh
-> sudo chmod 666 /var/run/docker.sock
+> $ sudo apt install curl git -y  
+> $ curl https://get.docker.com | sudo sh  
+> $ sudo chmod 666 /var/run/docker.sock  
    
 ## ２．実行  
   
