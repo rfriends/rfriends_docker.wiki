@@ -12,9 +12,9 @@ sudoなしで実行できるよう設定してください。
 
 > [!TIP]
 > Ubuntu で Docker のインストール  
-> https://qiita.com/tf63/items/c21549ba44224722f301    
->
-> ubuntu 22.04ではうまくいきますが、24.04では失敗します。
+> sudo apt install curl git -y
+> curl https://get.docker.com | sudo sh
+> sudo chmod 666 /var/run/docker.sock
    
 ## ２．実行  
   
@@ -54,11 +54,6 @@ Successfully tagged rfriends3:latest
 ```
 
 と表示されたら成功です。  
-  
-アクセスエラーが出るときは以下を行って、再度実行してください。
-```
-$ sudo chmod 666 /var/run/docker.sock
-```
   
 ３）Dockerイメージ一覧を確認  
 ```
