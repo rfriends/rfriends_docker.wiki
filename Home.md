@@ -37,8 +37,8 @@ git clone https://github.com/rfriends/rfriends_docker.git
 ホストでidを実行する。 
 ```
 id  
-uid=1000(user) gid=1000(user)
 ```
+uid=1000(user) gid=1000(user)
   
 Dockerfileのuid,gidを設定してください。  
 ENV uid=1000  
