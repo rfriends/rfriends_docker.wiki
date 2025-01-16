@@ -11,9 +11,9 @@ sudoなしで実行できるよう設定してください。
 
 UbuntuにDockerをインストールする簡単な方法です。  
 ```
-$ sudo apt update && sudo apt install curl git -y  
-$ curl https://get.docker.com | sudo sh  
-$ sudo chmod 666 /var/run/docker.sock  
+sudo apt update && sudo apt install curl -y  
+curl https://get.docker.com | sudo sh  
+sudo chmod 666 /var/run/docker.sock  
 ```
    
 ## ２．実行  
@@ -26,10 +26,10 @@ rfriends_docker.gitをクローンする。これはubuntu 24.04にrfriends3を�
 rfriends_docker.git内にDockerfile他必要なファイルがそろっています。  
 
 ```
-$ cd ~/  
-$ sudo apt-get -y install git  
-$ rm -rf rfriends_docker
-$ git clone https://github.com/rfriends/rfriends_docker.git  
+cd ~/  
+sudo apt-get -y install git  
+rm -rf rfriends_docker
+git clone https://github.com/rfriends/rfriends_docker.git  
 ```  
 
 ２）Dockerイメージの作成  
