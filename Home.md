@@ -57,8 +57,8 @@ Successfully tagged rfriends3:latest
 と表示されたら成功です。  
   
 > [!TIP]
-> "permission denied"のエラーが出る場合は以下を試してみてください。 
-> sudo chmod 666 /var/run/docker.sock
+> "permission denied"のエラーが出る場合は以下を試してみてください。   
+> sudo chmod 666 /var/run/docker.sock  
   
 ３）Dockerイメージ一覧を確認  
 ```
