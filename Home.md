@@ -34,39 +34,41 @@ git clone https://github.com/rfriends/rfriends_docker.git
 
 ２）Dockerイメージの作成  
   
-ホストで  
+ホストでidを実行する。 
 ```
-$ id  
+id  
 uid=1000(user) gid=1000(user)
 ```
-を実行し  
+  
 Dockerfileのuid,gidを設定してください。  
 ENV uid=1000  
 ENV gid=1000  
   
+コンテナのビルドをおこないます。  
 実行には時間がかかります。  
   
 ```
-$ cd rfriends_docker  
-$ docker build ./ -t rfriends3  
+cd rfriends_docker  
+docker build ./ -t rfriends3  
+```  
 Successfully built xxxxxxxxxxxx   
 Successfully tagged rfriends3:latest  
-```
-
+  
 と表示されたら成功です。  
   
 ３）Dockerイメージ一覧を確認  
 ```
-$ docker images  
+docker images  
+```
 REPOSITORY TAG IMAGE ID CREATED SIZE   
 rfriends3  
-```
+  
 ４）Dockerコンテナの起動  
   
 ホスト側で以下を実行してください。  
   
 ```
-$ sh ex_rfriends.sh
+sh ex_rfriends.sh
 ```
 
 ５）rfriendsの実行  
