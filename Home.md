@@ -115,8 +115,11 @@ $HOME/share/rfriends3/config
 ２）crontab.confを編集する  
   
 ```  
-vi $HOME/share/rfriends3/config/crontab.conf  
+cd $HOME/share/rfriends3/config  
+cp crontab crontab.conf  
+vi crontab.conf  
 ```  
+  
 ４）コンテナをスタートする。  
 ```
 cd rfriends_docker  
