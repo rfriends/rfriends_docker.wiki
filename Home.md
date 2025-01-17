@@ -119,6 +119,11 @@ $HOME/share/rfriends3/config
 crontab -l > $HOME/share/rfriends3/config/crontab.conf  
 ```  
 ４）sh ex_rfriends.shでコンテナをスタートする。  
+```
+cd rfriends_docker  
+docker build ./ -t rfriends3  
+sh ex_rfriends.sh  
+```
   
 ### 3.2 予約処理の復元  
   
@@ -129,7 +134,12 @@ crontab -l > $HOME/share/rfriends3/config/crontab.conf
 実行したい処理のみ 1 にする。   
 全て実行する場合は、変更の必要はありません。  
     
-３）sh ex_rfriends.shでコンテナをスタートする。  
+３）コンテナをスタートする。  
+```
+cd rfriends_docker  
+docker build ./ -t rfriends3  
+sh ex_rfriends.sh  
+```
   
 以上  
   
