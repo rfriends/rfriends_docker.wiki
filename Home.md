@@ -121,7 +121,6 @@ crontab -l > $HOME/share/rfriends3/config/crontab.conf
 ４）コンテナをスタートする。  
 ```
 cd rfriends_docker  
-docker build ./ -t rfriends3  
 sh rfriends_docker.sh  
 ```
   
@@ -134,7 +133,7 @@ sh rfriends_docker.sh
 実行したい処理のみ 1 にする。   
 全て実行する場合は、変更の必要はありません。  
     
-３）コンテナをスタートする。  
+３）コンテナを再作成後、スタートする。  
 ```
 cd rfriends_docker  
 docker build ./ -t rfriends3  
