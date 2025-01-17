@@ -120,7 +120,7 @@ cp crontab crontab.conf
 vi crontab.conf  
 ```  
   
-４）コンテナをスタートする。  
+３）コンテナをスタートする。  
 ```
 cd rfriends_docker  
 sh rfriends_docker.sh  
