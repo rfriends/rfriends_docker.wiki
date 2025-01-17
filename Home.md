@@ -109,31 +109,41 @@ $HOME/share/rfriends3/config
 > 以下の修正はよく理解してから行ってください。  
 > 修正を誤ると正常に動作しなくなります。 
 > 　　
-     
-１）ctrl-cでコンテナを終了する。  
+   
+１）現在の定期処理の設定を保存  
   
-２）定期処理の復元  
+**定期処理を行わない場合は、この処理は不要です。**  
+
+・コンテナが動作中に現在の定期処理（crontab）の設定を保存する。  
+rfriends3で、設定-定期実行-登録で  
+「crontab登録」を** 2回 **実行する。  
+  
+２）ctrl-cでコンテナを終了する。  
+  
+３）定期処理の復元  
   
 crontab.confを編集する  
   
 ```  
 cd $HOME/share/rfriends3/config  
-cp crontab crontab.conf  
+cp crontab.bak crontab.conf  
 vi crontab.conf   
-```
+```  
+  
 > [!CAUTION]
 > この処理を行うと、以降rfriends3で定期処理を編集しても
 > コンテナを再起動すると$HOME/share/rfriends3/config/crontab.confの設定に戻ります。  
 >   
    
-３）予約処理の復元  
+４）予約処理の復元  
  
 docker_start.sh のデイリー処理のoptの個所を修正する。
   
 実行したい処理のみ 1 にする。   
-全て実行する場合は、変更の必要はありません。  
+  
+**全て実行する場合は、変更の必要はありません。**  
     
-４）コンテナを再作成後、スタートする。  
+５）コンテナを再作成後、スタートする。  
 ```
 cd rfriends_docker  
 docker build ./ -t rfriends3  
