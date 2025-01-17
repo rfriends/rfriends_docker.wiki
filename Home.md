@@ -117,12 +117,14 @@ $HOME/share/rfriends3/config
 ・コンテナが動作中に現在の定期処理（crontab）の設定を保存する。  
 rfriends3で、設定-定期実行-登録で  
 「crontab登録」を **2回** 実行する。  
+これにより、$HOME/share/rfriends3/config/crontab.bak  
+が作成されます。  
   
 ２）ctrl-cでコンテナを終了する。  
   
 ３）定期処理の復元  
   
-crontab.confを編集する  
+crontab.confを確認・編集する  
   
 ```  
 cd $HOME/share/rfriends3/config  
