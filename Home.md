@@ -98,13 +98,20 @@ ctl-cでコンテナを終了させてください。
   
 ## ３．データ保存  
   
-$HOME/share/usr2  
+$HOME/share/smbdir/usr2  
 $HOME/share/rfriends3/config  
   
 上記の場所に録音データ、パラメータ設定が保存されており、このデータはコンテナが終了しても残っています。  
 　　
-> [!CAUTION]
-> ただし、予約、録音途中のデータ、自動実行設定等は消えます。  
+１）定期処理を戻したい場合は、ctrl-cでコンテナを終了する。  
+  
+２）設定ー定期実行ー編集で、内容を設定後、保存する。  
+  
+３）以下のコマンドを実行する。  
+```  
+crontab -l > $HOME/share/rfriends3/config/crontab.conf  
+```  
+４）sh ex_rfriends.shでコンテナをスタートする。  
   
 以上  
   
