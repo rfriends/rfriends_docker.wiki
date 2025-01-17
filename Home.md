@@ -72,7 +72,7 @@ rfriends3
 ホスト側で以下を実行してください。  
   
 ```
-sh ex_rfriends.sh
+sh rfriends_docker.sh
 ```
 
 ５）rfriendsの実行  
@@ -118,18 +118,18 @@ $HOME/share/rfriends3/config
 ```  
 crontab -l > $HOME/share/rfriends3/config/crontab.conf  
 ```  
-４）sh ex_rfriends.shでコンテナをスタートする。  
+４）コンテナをスタートする。  
 ```
 cd rfriends_docker  
 docker build ./ -t rfriends3  
-sh ex_rfriends.sh  
+sh rfriends_docker.sh  
 ```
   
 ### 3.2 予約処理の復元  
   
 １）ctrl-cでコンテナを終了する。  
   
-２）start.sh のデイリー処理のoptの個所を修正する。
+２）docker_start.sh のデイリー処理のoptの個所を修正する。
   
 実行したい処理のみ 1 にする。   
 全て実行する場合は、変更の必要はありません。  
@@ -138,7 +138,7 @@ sh ex_rfriends.sh
 ```
 cd rfriends_docker  
 docker build ./ -t rfriends3  
-sh ex_rfriends.sh  
+sh rfriends_docker.sh  
 ```
   
 以上  
