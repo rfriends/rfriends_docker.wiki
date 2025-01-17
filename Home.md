@@ -112,17 +112,20 @@ $HOME/share/rfriends3/config
   
 １）ctrl-cでコンテナを終了する。  
   
-２）設定ー定期実行ー編集で、内容を設定後、保存する。  
+２）crontab.confを編集する  
   
-３）以下のコマンドを実行する。  
 ```  
-crontab -l > $HOME/share/rfriends3/config/crontab.conf  
+vi $HOME/share/rfriends3/config/crontab.conf  
 ```  
 ４）コンテナをスタートする。  
 ```
 cd rfriends_docker  
 sh rfriends_docker.sh  
 ```
+> [!CAUTION]
+> この処理を行うと、以降rfriends3で定期処理を編集しても
+> コンテナを再起動すると$HOME/share/rfriends3/config/crontab.confの設定に戻ります。  
+>    
   
 ### 3.2 予約処理の復元  
   
