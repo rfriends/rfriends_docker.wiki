@@ -115,7 +115,7 @@ crontab -l > $HOME/share/rfriends3/config/crontab.conf
 ```  
 ４）sh ex_rfriends.shでコンテナをスタートする。  
   
-### 3.3 予約処理の復元  
+### 3.2 予約処理の復元  
   
 １）ctrl-cでコンテナを終了する。  
   
