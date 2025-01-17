@@ -102,8 +102,10 @@ $HOME/share/smbdir/usr2
 $HOME/share/rfriends3/config  
   
 上記の場所に録音データ、パラメータ設定が保存されており、このデータはコンテナが終了しても残っています。  
-　　
-１）定期処理を戻したい場合は、ctrl-cでコンテナを終了する。  
+ 
+### 3.1 定期処理の復元  
+  
+１）ctrl-cでコンテナを終了する。  
   
 ２）設定ー定期実行ー編集で、内容を設定後、保存する。  
   
@@ -112,6 +114,17 @@ $HOME/share/rfriends3/config
 crontab -l > $HOME/share/rfriends3/config/crontab.conf  
 ```  
 ４）sh ex_rfriends.shでコンテナをスタートする。  
+  
+### 3.3 予約処理の復元  
+  
+１）ctrl-cでコンテナを終了する。  
+  
+２）start.sh のデイリー処理のoptの個所を修正する。
+  
+実行したい処理のみ 1 にする。   
+全て実行する場合は、変更の必要はありません。  
+    
+３）sh ex_rfriends.shでコンテナをスタートする。  
   
 以上  
   
