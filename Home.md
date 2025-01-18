@@ -91,10 +91,10 @@ sh rfriends_docker_win.sh
 
 ５）rfriendsの実行  
   
-コンテナのIPアドレスを172.17.0.2)とすると、
+コンテナのIPアドレスを172.17.0.2とすると、
    
 docker desktop windowsの場合は  
-ipconfigでwindowspcのIPアドレスを確認して、  
+ipconfigでホスト（windowspc）のIPアドレスを確認して、  
   
 ホスト側のブラウザで、
 ```
