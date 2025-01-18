@@ -61,8 +61,7 @@ crontab.confを確認・編集する
   
 ```  
 cd $HOME/share/rfriends3/config  
-cp crontab.bak crontab.conf  
-vi crontab.conf   
+vi crontab.bak   
 ```  
   
 > [!CAUTION]
