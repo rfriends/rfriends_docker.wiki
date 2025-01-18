@@ -91,13 +91,17 @@ sh rfriends_docker_win.sh
 
 ５）rfriendsの実行  
   
+コンテナのIPアドレスを172.17.0.2)とすると、
+   
+docker desktop windowsの場合は  
+ipconfigでwindowspcのIPアドレスを確認して、  
+  
 ホスト側のブラウザで、
 ```
-http://172.17.0.2:8000
+http://IPアドレス:8000
 ```
 と入力するとrfriends3が表示されます。
-172.17.0.2はコンテナのIPアドレスです。  
-  
+ 
 > [!TIP]  
 > ホストのIPアドレス:8000を入力すると、  
 > 同一LAN内の他のPCからアクセスできます。  
