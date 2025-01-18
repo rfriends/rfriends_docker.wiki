@@ -12,23 +12,19 @@
   
 https://github.com/rfriends/rfriends_docker/wiki/engine  
   
-### 1.1 Docker desktop for Windows  
+### 1.2 Docker desktop for Windows  
   
 https://github.com/rfriends/rfriends_docker/wiki/windows  
   
-### 1.1 Docker desktop for macOS  
+### 1.3 Docker desktop for macOS  
   
-https://github.com/rfriends/rfriends_docker/wiki/mac  
+https://github.com/rfriends/rfriends_docker/wiki/macOS  
   
-
+## ２．使用方法
   
 使用法については、チュートリアルを参考にしてください。  
 [チュートリアル](https://github.com/rfriends/rfriends3/wiki/%EF%BC%90%EF%BC%90%EF%BC%8E%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB) 
   
-６）終了  
-```
-ctl-cでコンテナを終了させてください。
-```
   
 ## ３．データ保存・復元  
   
