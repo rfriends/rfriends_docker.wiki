@@ -22,8 +22,9 @@ https://github.com/rfriends/rfriends_docker/wiki/macOS
   
 ## ２．使用方法
   
-使用法については、チュートリアルを参考にしてください。  
-[チュートリアル](https://github.com/rfriends/rfriends3/wiki/%EF%BC%90%EF%BC%90%EF%BC%8E%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB) 
+使用法については、マニュアルおよびチュートリアルを参考にしてください。  
+[マニュアル](https://github.com/rfriends/rfriends3/wiki)  
+[チュートリアル](https://github.com/rfriends/rfriends3/wiki/%EF%BC%90%EF%BC%90%EF%BC%8E%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB)  
   
   
 ## ３．データ保存・復元  
