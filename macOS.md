@@ -83,6 +83,8 @@ sh rfriends_docker_mac.sh
 Terminalでctl-cを入力してコンテナを終了させてください。
 ```
   
+終了すると、rfriends3の実行も終了するため、Webアクセスはできなくなります。  
+    
 以上  
   
   
