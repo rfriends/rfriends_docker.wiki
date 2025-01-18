@@ -67,6 +67,7 @@ http://IPアドレス:8000
 と入力するとrfriends3が表示されます。
  
 すでに別のrfriends3が動作している場合はポートを変更する必要があります。  
+  
 rfriends_docker_mac.shの  
 phttp='-p 8000:8000'を  
 phttp='-p 8001:8000'  
@@ -74,7 +75,7 @@ phttp='-p 8001:8000'
   
 変更したら、再び以下を実行してください。  
 ```  
-sh rfriends_docker_max.sh    
+sh rfriends_docker_mac.sh    
 ```  
   
 ５）終了  
