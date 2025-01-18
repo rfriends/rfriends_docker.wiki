@@ -30,7 +30,7 @@ git clone https://github.com/rfriends/rfriends_docker.git
 １）イメージの作成および実行を行う。  
   
 ```
-sh rfriends_docker.sh  
+sh rfriends_docker_win.sh  
 ```
 Successfully built xxxxxxxxxxxx   
 Successfully tagged rfriends3:latest  
