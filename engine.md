@@ -40,7 +40,6 @@ Dockerファイルの修正
 Dockerfileのuid,gidを設定してください。  
 ENV uid=1000  
 ENV gid=1000    
-```
   
 ３）イメージの作成および実行を行う。  
   
