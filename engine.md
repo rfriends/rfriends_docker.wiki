@@ -20,8 +20,6 @@ sudo chmod 666 /var/run/docker.sock
 cd ~/
 rm -rf rfriends_docker
 git clone https://github.com/rfriends/rfriends_docker.git   
-cd rfriends_docker  
-sh rfriends_docker.sh
 ```
  
 ### 2.2 rfriends3のイメージを作成し実行する。
