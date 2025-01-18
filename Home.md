@@ -6,6 +6,8 @@
   
 ## １．docker環境  
   
+### 1.1 docker engine  
+  
 　docker環境に関しては構築済みを前提に話を進めます。  
 sudoなしで実行できるよう設定してください。  
 
@@ -15,7 +17,15 @@ sudo apt update && sudo apt install curl -y
 curl https://get.docker.com | sudo sh  
 sudo chmod 666 /var/run/docker.sock  
 ```
-   
+### 1.2 docker desktop (windows)  
+  
+・Windows に Docker Desktop をインストール
+https://docs.docker.jp/docker-for-windows/install.html
+に従って、docker desktopをインストールしてください。 
+  
+・次に、Git Bashをインストールしてください。  
+https://gitforwindows.org/  
+     
 ## ２．実行  
   
 　Dockerイメージの作成から実行まで。  
@@ -24,6 +34,7 @@ sudo chmod 666 /var/run/docker.sock
   
 rfriends_docker.gitをクローンする。これはubuntu 24.04にrfriends3をインストールして実行します。  
 rfriends_docker.git内にDockerfile他必要なファイルがそろっています。  
+terminalを開いて、(docker desktp windowsの場合は、Git Bash)
 
 ```
 cd ~/  
@@ -73,6 +84,9 @@ rfriends3
   
 ```
 sh rfriends_docker.sh
+  
+docker desktop windowsの場合は
+sh rfriends_docker_win.sh
 ```
 
 ５）rfriendsの実行  
