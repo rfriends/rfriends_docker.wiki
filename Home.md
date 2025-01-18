@@ -19,8 +19,8 @@ sudo chmod 666 /var/run/docker.sock
 ```
 ### 1.2 docker desktop (windows)  
   
-・Windows に Docker Desktop をインストール
-https://docs.docker.jp/docker-for-windows/install.html
+・Windows に Docker Desktop をインストール  
+https://docs.docker.jp/docker-for-windows/install.html  
 に従って、docker desktopをインストールしてください。 
   
 ・次に、Git Bashをインストールしてください。  
