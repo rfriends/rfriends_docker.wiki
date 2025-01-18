@@ -2,6 +2,8 @@
    
 　windowsにDocker Desktopをインストールして実行する。
   
+![スクリーンショット (1)](https://github.com/user-attachments/assets/b4a98475-36ef-4837-9486-b156d599e41b)
+
 ## １．Docker Desktopのインストール  
   
 ```
