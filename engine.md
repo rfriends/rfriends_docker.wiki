@@ -2,6 +2,8 @@
    
 　ubuntuにDocker Engineをインストールして実行する。
   
+![Screenshot from 2025-01-19 06-43-11](https://github.com/user-attachments/assets/f2e75770-578f-4245-880b-f798a430c0f3)
+
 ## １．Docker Engineのインストール  
   
 ```
