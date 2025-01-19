@@ -48,6 +48,8 @@ ENV gid=20
   
 ```
 sh rfriends_docker_mac.sh  
+... 
+rfriends3が使用できます。  
 ```
 Successfully built xxxxxxxxxxxx   
 Successfully tagged rfriends3:latest  
@@ -82,7 +84,7 @@ sh rfriends_docker_mac.sh
   
 ５）終了  
 ```
-Terminalでctl-cを入力してコンテナを終了させてください。
+Terminalでctl-cを2回入力してコンテナを終了させてください。
 ```
   
 終了すると、rfriends3の実行も終了するため、Webアクセスはできなくなります。  
