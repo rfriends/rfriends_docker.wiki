@@ -47,9 +47,9 @@ ENV gid=1000
   
 ```
 sh rfriends_docker.sh  
+... 
+rfriendsが使用できます。  
 ```
-Successfully built xxxxxxxxxxxx   
-Successfully tagged rfriends3:latest  
   
 と表示されたら成功です。  
   
@@ -73,7 +73,7 @@ http://172.17.0.2:8000
     
 ５）終了  
 ```
-Terminalでctl-cを入力してコンテナを終了させてください。
+Terminalでctl-cを2回入力してコンテナを終了させてください。
 ```
   
 終了すると、rfriends3の実行も終了するため、Webアクセスはできなくなります。  
