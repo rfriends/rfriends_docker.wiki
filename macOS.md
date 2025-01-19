@@ -44,10 +44,13 @@ Dockerfileのuid,gidを設定してください。
 ENV uid=501  
 ENV gid=20    
   
+> [!CAUTION]
+> この修正をしなくても動作は可能ですが、shareディレクトリ内のファイルの修正はできません、  
+  
 ３）イメージの作成および実行を行う。  
   
 ```
-sh rfriends_docker_mac.sh  
+bash mac_rfriends_docker.sh  
 ... 
 rfriends3が使用できます。  
 ```
@@ -77,7 +80,7 @@ phttp='-p 8001:8000'
   
 変更したら、再び以下を実行してください。  
 ```  
-sh rfriends_docker_mac.sh    
+bash mac_rfriends_docker.sh    
 ```  
   
 ５）終了  
