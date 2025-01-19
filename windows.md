@@ -34,7 +34,7 @@ git clone https://github.com/rfriends/rfriends_docker.git
 ```  
 bash rfriends_docker_win.sh  
 ...  
------ recovery end
+rfriendsが使用できます。  
 ```    
   
 と表示されたら成功です。  
@@ -59,7 +59,7 @@ http://IPアドレス:8000
     
 ３）終了  
 ```
-Git Bashでctl-cを入力してコンテナを終了させてください。
+Git Bashでctl-cを2回入力してコンテナを終了させてください。
 ```
   
 終了すると、rfriends3の実行も終了するため、Webアクセスはできなくなります。  
