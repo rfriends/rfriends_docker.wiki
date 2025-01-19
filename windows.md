@@ -32,7 +32,7 @@ git clone https://github.com/rfriends/rfriends_docker.git
 １）イメージの作成および実行を行う。  
   
 ```  
-bash rfriends_docker_win.sh  
+bash win_rfriends_docker.sh  
 ...  
 rfriendsが使用できます。  
 ```    
