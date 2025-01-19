@@ -4,10 +4,8 @@
   
 　dockerに関しては初心者ですので、突っ込みどころ満載だと思います。  
   
-![スクリーンショット 2025-01-19 065455](https://github.com/user-attachments/assets/04c1bba4-9b47-42eb-ae93-1f8b3cab8004)
-
-
-
+![スクリーンショット 2025-01-19 160852](https://github.com/user-attachments/assets/475ec1f1-9314-4aa3-92eb-6b1dcdad0249)
+  
 ## １．docker環境構築  
   
 環境別に記述しています。  
