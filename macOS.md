@@ -35,6 +35,9 @@ uid=501(user) gid=20(staff)
   
 ２）Dockerファイルを修正する。  
   
+> [!CAUTION]  
+> この修正をしなくても動作は可能ですが、shareディレクトリ内のファイルの修正はできません。  
+  
 ```
 cd rfriends_docker  
 Dockerファイルの修正  
@@ -43,9 +46,6 @@ Dockerファイルの修正
 Dockerfileのuid,gidを設定してください。  
 ENV uid=501  
 ENV gid=20    
-  
-> [!CAUTION]
-> この修正をしなくても動作は可能ですが、shareディレクトリ内のファイルの修正はできません、  
   
 ３）イメージの作成および実行を行う。  
   
