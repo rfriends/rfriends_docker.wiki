@@ -51,8 +51,6 @@ sh rfriends_docker_mac.sh
 ... 
 rfriends3が使用できます。  
 ```
-Successfully built xxxxxxxxxxxx   
-Successfully tagged rfriends3:latest  
   
 と表示されたら成功です。  
   
