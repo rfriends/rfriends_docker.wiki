@@ -29,7 +29,9 @@ https://github.com/rfriends/rfriends_docker/wiki/macOS
  
 ２）定期実行処理を登録する。  
 **定期処理を行わない場合は、この処理は不要です。**  
+  
 [設定]-[定期実行]-[登録]でcrontab登録を実行する。  
+crontab登録時に復元データを自動で作成します。  
   
 ３）使用法については、マニュアルおよびチュートリアルを参考にしてください。  
 [マニュアル](https://github.com/rfriends/rfriends3/wiki)  
