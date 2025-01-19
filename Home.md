@@ -59,17 +59,12 @@ rfriends3で、設定-定期実行-登録で
   
 **定期処理を行わない場合は、この処理は不要です。**  
   
-crontab.confを確認・編集する  
+１）[ヘルプ]-[システム更新]で安定版1.1.3c以上にする。  
+２）[設定]-[定期実行]-[登録]でcrontab登録を実行する。  
+３）コンテナをいったん終了し、再度実行する。  
   
-```  
-cd $HOME/share/rfriends3/config  
-vi crontab.bak   
-```  
-  
-> [!CAUTION]
-> この処理を行うと、以降rfriends3で定期処理を編集しても
-> コンテナを再起動すると$HOME/share/rfriends3/config/crontab.confの設定に戻ります。  
->   
+> [!NOTE]
+> 再実行後、crontab登録した内容になっているかどうか確認してください。  
    
 ### 3.4 予約処理の復元設定  
  
