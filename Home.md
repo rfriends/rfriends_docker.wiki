@@ -24,10 +24,12 @@ https://github.com/rfriends/rfriends_docker/wiki/macOS
   
 ## ２．使用方法
   
+システム構築後に、まずrfriends3を最新に更新してください。  
+[ヘルプ]-[システム更新]で安定版1.1.3c以上  
+  
 使用法については、マニュアルおよびチュートリアルを参考にしてください。  
 [マニュアル](https://github.com/rfriends/rfriends3/wiki)  
 [チュートリアル](https://github.com/rfriends/rfriends3/wiki/%EF%BC%90%EF%BC%90%EF%BC%8E%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB)  
-  
   
 ## ３．データ保存・復元  
   
