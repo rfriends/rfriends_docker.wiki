@@ -31,8 +31,8 @@ git clone https://github.com/rfriends/rfriends_docker.git
 
 １）イメージの作成および実行を行う。  
   
-```
-sh rfriends_docker_win.sh  
+```  
+bash rfriends_docker_win.sh  
 ...  
 ----- recovery end
 ```    
