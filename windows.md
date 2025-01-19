@@ -33,9 +33,9 @@ git clone https://github.com/rfriends/rfriends_docker.git
   
 ```
 sh rfriends_docker_win.sh  
-```
-Successfully built xxxxxxxxxxxx   
-Successfully tagged rfriends3:latest  
+...  
+----- recovery end
+```    
   
 と表示されたら成功です。  
   
@@ -49,17 +49,17 @@ Successfully tagged rfriends3:latest
   
 ipconfigでホスト（windowspc）のIPアドレスを確認して、  
 ```
-http://172.17.0.2:8000
+http://IPアドレス:8000
 ```
 と入力するとrfriends3が表示されます。
  
 > [!TIP]  
 > ホストのIPアドレス:8000を入力すると、  
-> 同一LAN内の他のPCからアクセスできます。  
+> 同一LAN内の他のPCからもアクセスできます。  
     
 ３）終了  
 ```
-Terminalでctl-cを入力してコンテナを終了させてください。
+Git Bashでctl-cを入力してコンテナを終了させてください。
 ```
   
 終了すると、rfriends3の実行も終了するため、Webアクセスはできなくなります。  
