@@ -60,8 +60,16 @@ docker_start.sh のデイリー処理のoptの個所を修正する。
   
 ### 3.3 コンテナを再作成後、スタートする。  
 ```
-cd rfriends_docker  
-sh rfriends_docker***.sh  
+cd rfriends_docker
+    
+engineの場合
+bash rfriends_docker.sh
+  
+macOSの場合
+bash mac_rfriends_docker.sh
+  
+windowsの場合
+bash win_rfriends_docker.sh  
 ```  
 ### 3.4 確認 
   
