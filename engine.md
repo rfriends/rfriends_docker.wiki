@@ -55,7 +55,7 @@ ENV gid=1000
   
 ```  
 docker compose up  
-~~sh rfriends_docker.sh~~  
+~~ sh rfriends_docker.sh ~~  
 ... 
 rfriendsが使用できます。  
 ```
