@@ -50,7 +50,7 @@ ENV gid=20
 ３）イメージの作成および実行を行う。  
   
 ```
-bash mac_rfriends_docker.sh  
+docker compose up  
 ... 
 rfriends3が使用できます。  
 ```
@@ -70,22 +70,10 @@ rfriends3が使用できます。
 http://IPアドレス:8000
 ```
 と入力するとrfriends3が表示されます。
- 
-すでに別のrfriends3が動作している場合はポートを変更する必要があります。  
-  
-rfriends_docker_mac.shの  
-phttp='-p 8000:8000'を  
-phttp='-p 8001:8000'  
-に変更してください。（8001は例です）  
-  
-変更したら、再び以下を実行してください。  
-```  
-bash mac_rfriends_docker.sh    
-```  
-  
+    
 ５）終了  
 ```
-Terminalでctl-cを2回入力してコンテナを終了させてください。
+Terminalでctl-cを3回入力してコンテナを終了させてください。
 ```
   
 終了すると、rfriends3の実行も終了するため、Webアクセスはできなくなります。  
