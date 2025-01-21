@@ -56,12 +56,12 @@ ENV gid=1000
 ```  
 docker compose up  
 ...  
-~~ sh rfriends_docker.sh ~~  
   
 rfriendsが使用できます。  
 ```
   
 と表示されたら成功です。  
+~~ sh rfriends_docker.sh ~~  
   
 > [!TIP]
 > "permission denied"のエラーが出る場合は以下を試してみてください。   
