@@ -53,8 +53,9 @@ ENV gid=1000
   
 ３）イメージの作成および実行を行う。  
   
-```
-sh rfriends_docker.sh  
+```  
+docker compose up  
+~~sh rfriends_docker.sh~~  
 ... 
 rfriendsが使用できます。  
 ```
