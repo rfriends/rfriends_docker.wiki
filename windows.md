@@ -43,7 +43,7 @@ git clone https://github.com/rfriends/rfriends_docker.git
 １）イメージの作成および実行を行う。  
   
 ```  
-bash win_rfriends_docker.sh  
+docke compose up 
 ...  
 rfriendsが使用できます。  
 ```    
@@ -70,7 +70,7 @@ http://IPアドレス:8000
     
 ３）終了  
 ```
-Git Bashでctl-cを2回入力してコンテナを終了させてください。
+Windows Terminalでctl-cを3回入力してコンテナを終了させてください。
 ```
   
 終了すると、rfriends3の実行も終了するため、Webアクセスはできなくなります。  
