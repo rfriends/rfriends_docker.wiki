@@ -13,10 +13,10 @@ sudo chmod 666 /var/run/docker.sock
 ```  
 確認  
 ```  
-docker --version  
+$ docker --version  
 Docker version 27.5.0, build a187fa5  
   
-docker compose version  
+$ docker compose version  
 Docker Compose version v2.32.4
 ```  
      
