@@ -46,7 +46,7 @@ uid=1000(user) gid=1000(user)
   
 ```
 cd rfriends_docker  
-Dockerファイルの修正  
+vi Dockerfile  
 ```
    
 Dockerfileのuid,gidを設定してください。  
