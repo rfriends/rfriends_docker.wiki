@@ -32,8 +32,10 @@ rm -rf rfriends_docker
 git clone https://github.com/rfriends/rfriends_docker.git   
 ```
  
-### 2.2 rfriends3のイメージを作成し実行する。
-
+### 2.2 rfriends3のイメージを作成し実行する。  
+  
+通常は修正の必要はありません。  
+  
 １）ホストでidを実行する。 
 ```
 id  
@@ -51,7 +53,7 @@ Dockerfileのuid,gidを設定してください。
 ENV uid=1000  
 ENV gid=1000    
   
-３）イメージの作成および実行を行う。  
+## 2.3 イメージの作成および実行を行う。  
   
 ```  
 docker compose up  
@@ -66,7 +68,7 @@ rfriendsが使用できます。
 > "permission denied"のエラーが出る場合は以下を試してみてください。   
 > sudo chmod 666 /var/run/docker.sock  
   
-４）rfriends3にアクセスする  
+## 2.4 rfriends3にアクセスする  
   
 ホスト側で以下を実行してください。  
   
@@ -80,7 +82,7 @@ http://172.17.0.2:8000
 > ホストのIPアドレス:8000を入力すると、  
 > 同一LAN内の他のPCからアクセスできます。  
     
-５）終了  
+## 2.5 終了  
 ```
 Terminalでctl-cを2回入力してコンテナを終了させてください。
 ```
