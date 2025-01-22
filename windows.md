@@ -33,9 +33,9 @@ cd ~/
 rm -rf rfriends_docker
 git clone https://github.com/rfriends/rfriends_docker.git   
 ```
-エディタで、docker-compose.ymlを開き下記の個所をコメントにする。  
+~~エディタで、docker-compose.ymlを開き下記の個所をコメントにする。~~  
   
-![g3](https://github.com/user-attachments/assets/25fef9e6-63da-453c-baf9-6f59b5b5e8e4)
+~~![g3](https://github.com/user-attachments/assets/25fef9e6-63da-453c-baf9-6f59b5b5e8e4)~~
 
   
 ### 2.2 rfriends3のイメージを作成し実行する。
