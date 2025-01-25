@@ -22,7 +22,28 @@ https://github.com/rfriends/rfriends_docker/wiki/windows
   
 https://github.com/rfriends/rfriends_docker/wiki/macOS  
   
-## ２．使用方法
+  
+## ２．コンテナの操作  
+  
+Webで起動が確認出来たら、ctrl-cを3回でコンテナを停止させてください。  
+次男に、以下のコマンドを入力してください。  
+  
+$ docker ps -a  
+  
+CONTAINER ID   IMAGE       COMMAND                  CREATED          STATUS                        PORTS     NAMES  
+7d58171ef373   rfriends3   "sh ./docker_start.s…"   11 minutes ago   Exited (137) 32 seconds ago             rfriends_docker-radio-1  
+  
+コンテナ名が、rfriends_docker-radio-1、となっているのがわかります。  
+以下で再起動できます。  
+  
+$ sudo docker start rfriends_docker-radio-1  
+rfriends_docker-radio-1  
+  
+停止はctrl-cを3回ではなく、以下のコマンドになります。  
+$ sudo docker stop rfriends_docker-radio-1  
+rfriends_docker-radio-1  
+
+## ３．使用方法
   
 １）システム構築後に、まずrfriends3を最新に更新してください。  
 [ヘルプ]-[システム更新]で安定版1.1.3c以上にする。 
@@ -37,7 +58,7 @@ crontab登録時に復元データを自動で作成します。
 [マニュアル](https://github.com/rfriends/rfriends3/wiki)  
 [チュートリアル](https://github.com/rfriends/rfriends3/wiki/%EF%BC%90%EF%BC%90%EF%BC%8E%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB)  
   
-## ３．データ保存・復元  
+## ４．データ保存・復元  
   
 $HOME/share/smbdir/usr2  
 $HOME/share/rfriends3/config  
