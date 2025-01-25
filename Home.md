@@ -26,7 +26,7 @@ https://github.com/rfriends/rfriends_docker/wiki/macOS
 ## ２．コンテナの操作  
   
 Webで起動が確認出来たら、ctrl-cを3回でコンテナを停止させてください。  
-次男に、以下のコマンドを入力してください。  
+次に、以下のコマンドを入力してください。  
   
 $ docker ps -a  
   
@@ -36,11 +36,11 @@ CONTAINER ID   IMAGE       COMMAND                  CREATED          STATUS     
 コンテナ名が、rfriends_docker-radio-1、となっているのがわかります。  
 以下で再起動できます。  
   
-$ sudo docker start rfriends_docker-radio-1  
+$ docker start rfriends_docker-radio-1  
 rfriends_docker-radio-1  
   
 停止はctrl-cを3回ではなく、以下のコマンドになります。  
-$ sudo docker stop rfriends_docker-radio-1  
+$ docker stop rfriends_docker-radio-1  
 rfriends_docker-radio-1  
 
 ## ３．使用方法
