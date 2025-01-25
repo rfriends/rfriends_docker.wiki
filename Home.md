@@ -6,9 +6,17 @@
   
 ![スクリーンショット 2025-01-19 160852](https://github.com/user-attachments/assets/475ec1f1-9314-4aa3-92eb-6b1dcdad0249)
   
-## １．docker環境構築  
+## １．docker環境構築
+    
+１）操作するユーザをdockerグループに追加すればsudoなしでdockerが操作できます。  
+```
+sudo gpasswd -a $USER docker  
+sudo systemctl restart docker  
+exit  
+```
+再ログインしてください。  
   
-環境別に記述しています。  
+２）docker環境は環境別に記述しています。  
   
 ### 1.1 Docker Engine    
   
